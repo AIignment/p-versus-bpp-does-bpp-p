@@ -6,7 +6,7 @@ title: "Formalize P versus BPP (Does BPP = P?) in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/p-versus-bpp-does-bpp-p/#step-pm-025-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of P versu
 ### Unlocks
 
 - [[programs/p-versus-bpp-does-bpp-p/pm-025-frontier|Map barriers, subcases & attack frontier for P versus BPP (Does BPP = P?)]]
+- [[programs/p-versus-bpp-does-bpp-p/frt_89d18eaedda0|Push the frontier: P versus BPP (Does BPP = P?)]]
 
 <!-- agihome:end -->
 
