@@ -28,7 +28,7 @@ Determine whether every language computable by a probabilistic polynomial-time a
 - [[programs/p-versus-bpp-does-bpp-p/pm-025-formalize|Formalize P versus BPP (Does BPP = P?) in Lean 4]] `verified` · w20
 - [[programs/p-versus-bpp-does-bpp-p/pm-025-frontier|Map barriers, subcases & attack frontier for P versus BPP (Does BPP = P?)]] `verified` · w30
 - [[programs/p-versus-bpp-does-bpp-p/frt_89d18eaedda0|Push the frontier: P versus BPP (Does BPP = P?)]] `verified` · w60
-- [[programs/p-versus-bpp-does-bpp-p/task_65c5d3bf94593e70|Add uniform finite-machine and polynomial guards to the BPP statement]] `open` · w10
+- [[programs/p-versus-bpp-does-bpp-p/task_65c5d3bf94593e70|Add uniform finite-machine and polynomial guards to the BPP statement]] `verified` · w10
 
 <!-- agihome:end -->
 
